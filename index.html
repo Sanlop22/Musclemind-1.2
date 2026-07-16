@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musclemid</title>
+
+     <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="header">
+
+         <div class="logo-container">
+            <img src="assets/brazo.png" alt="brazo.png"  class="logo-img">
+             <h1 class="logo" >  Muscle<span>mind</span>
+             </h1>
+        </div>
+
+            <ul class="menu">
+
+                <li>Pilares</li>
+                <li>Rutinas</li>
+                <li>Progreso</li>
+            
+             </ul>
+
+        <button class="btn-header">
+            
+            EMPEZAR AHORA
+
+        </button>
+    </header>
+    <main class="container">
+        
+        <section class="form-crearcuenta">
+            <h2 id="form-crearcuenta">Crear Cuenta</h2>
+            <form id="crud-form">
+                <input type="hidden" id="item-id">
+
+                <div class="form-group">
+                    <label for="item-name"> Nombre: </label>
+                    <input type="text" id="item-name" required placeholder="Maria">
+
+                </div>
+
+                <div class="form-group">
+                    <label for="item-lastname">Apellido:</label>
+                    <input type="text" id="item-lastname" required placeholder="Peréz">
+                </div>
+
+                <div class="form-group">
+                    <label for="item-category"> Genero: </label>
+                    <select id="item-category" required>
+                        <option value="">Selecione una opcion</option>
+                        <option value="Femenimo">Femenino </option>
+                        <option value="Masculino">Masculino</option>
+
+
+                    </select>
+
+                </div>
+                <div class="form-group">
+                    <label for="item-descripcion"> Detalle sus objetivos</label>
+                    <textarea id="item-desc" rows="3" required placeholder="Breve descripción de objetivos..."></textarea>
+                   
+
+                </div>
+
+                <div class="form-button">
+                    <button type="submit" id="Guardar" class= "btn btn-success"> Guardar</button>
+                    <button type="button" id="Borrar" class="btn btn-secondary">
+                       Borrar
+                    </button>
+                </div>
+
+            </form>
+
+
+        </section>
+    
+
+        <section class="Vinculados">
+        <h2>Clientes preferenciales</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                     <th>Apellido</th>
+                     <th>Género</th>
+                         <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="data-table-body"></tbody>
+
+        </table>
+
+        
+    </main>
+
+    <script src="js/app.js"></script>
+    
+</body>
+</html>
